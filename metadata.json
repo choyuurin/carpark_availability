@@ -1,0 +1,6 @@
+{
+  "name": "Singapore Real-Time Carpark Availability",
+  "description": "Live interactive map and finder for real-time carpark availability across Singapore powered by LTA DataMall dataset.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
